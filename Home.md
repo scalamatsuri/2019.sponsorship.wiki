@@ -35,4 +35,4 @@
 - [[常設ブース|常設ブース]]
 - [[宴|宴]]
 
-ご不明点につきましては、スポンサー申込時のご案内メールにご返信いただくか、[問い合わせフォーム](https://docs.google.com/forms/d/e/1FAIpQLSfiRa3AIShPAPaZJ5o1sKfdvUzwMlP6Mysw_qnVsI9o1zocuw/viewform)よりご連絡ください。
+ご不明点につきましては、スポンサー申込時のご案内メールにご返信いただくか、sponsor[at]scalamatsuri.org へご連絡ください。
