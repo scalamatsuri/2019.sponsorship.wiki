@@ -10,8 +10,8 @@
 
 |対象|期日|ご提出物|ご提出フォーム|
 |--|--|--|--|
-|全スポンサー|ご準備が出来次第|Webサイト掲載用ロゴ|https://goo.gl/forms/jDX7RRd58JtD895L2|
-|将軍・大老・大名・侍|ご準備が出来次第|Webサイト掲載情報|https://goo.gl/forms/Sqd5abCtY0EyN6W32|
+|全スポンサー|ご準備ができ次第|Webサイト掲載用ロゴ|https://goo.gl/forms/jDX7RRd58JtD895L2|
+|将軍・大老・大名・侍|ご準備ができ次第|Webサイト掲載情報|https://goo.gl/forms/Sqd5abCtY0EyN6W32|
 |将軍・大老・大名|2019/3/22|印刷物用ロゴ|https://goo.gl/forms/BiyLHqrbPufV6dBj2|
 |将軍・大老・大名|2019/5/17|広告用スライド素材|https://goo.gl/forms/Om8G6JPWV4kqRwFS2|
 |将軍・大老・大名・侍|2019/5/24|貴社ノベルティリスト|https://goo.gl/forms/lzkUNem56csFAs1Q2|
