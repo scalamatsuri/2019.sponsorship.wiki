@@ -1,0 +1,19 @@
+# Webサイトへのロゴ掲載特典概要
+## 対象スポンサー
+**全スポンサー**
+
+## 概要
+ScalaMatsuriウェブサイトのトップページにロゴを掲載いたします。将軍スポンサーはfirst view位置（下記画像参照）、その他のスポンサープランではトップページ下部に掲載いたします。  
+今年度にWebサイトのリニューアルを予定しておりますが、リニューアル後のWebサイトでもロゴは現行Webサイトと同等の位置に掲載される予定です。
+
+参考：2018年度のトップページ表示例
+[![Screenshot from Gyazo](https://gyazo.com/ab929b04d0ed86dc0d8f7aaec25ab04d/raw)](https://gyazo.com/ab929b04d0ed86dc0d8f7aaec25ab04d)
+
+## ご提出物
+ScalaMatsuri Webサイトに掲載するロゴ画像
+
+## 期日
+**ご準備ができ次第**
+
+## ご提出フォーム
+https://goo.gl/forms/jDX7RRd58JtD895L2
