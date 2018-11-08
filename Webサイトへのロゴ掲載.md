@@ -17,3 +17,6 @@ ScalaMatsuri Webサイトに掲載するロゴ画像
 
 ## ご提出フォーム
 https://goo.gl/forms/jDX7RRd58JtD895L2
+
+## 関連するFAQ
+- [[ロゴ・社名掲載について|FAQ#%E3%83%AD%E3%82%B4%E7%A4%BE%E5%90%8D%E6%8E%B2%E8%BC%89%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6]]
