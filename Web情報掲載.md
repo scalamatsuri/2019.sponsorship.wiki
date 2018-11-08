@@ -16,4 +16,4 @@ ScalaMatsuri Webサイトに掲載する情報(貴社サービスのご説明や
 https://goo.gl/forms/Sqd5abCtY0EyN6W32
 
 ## 関連するFAQ
-- [[ロゴ・社名掲載について|FAQ#%E3%83%AD%E3%82%B4%E7%A4%BE%E5%90%8D%E6%8E%B2%E8%BC%89%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6]]
+- [[Web情報掲載について|FAQ#Web情報掲載について]]
