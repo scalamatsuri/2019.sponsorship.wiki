@@ -8,14 +8,13 @@
 |対象|期日|必要なもの|提出フォーム|
 |--|--|--|--|
 |**全スポンサー**    |**お申込み直後** |**請求書のご確認とご返信**   | - |
-|全スポンサー        |ご準備ができ次第  |Webサイト掲載用ロゴ         | https://goo.gl/forms/jDX7RRd58JtD895L2|
-|将軍・大老・大名・侍 |ご準備ができ次第  |Webサイト掲載情報           | https://goo.gl/forms/Sqd5abCtY0EyN6W32|
-|宴                |2019/1/31      |懇親会の冠名                |  |
-|将軍・大老・大名    |2019/3/22      |弊社ノベルティグッズ掲載用ロゴ | https://goo.gl/forms/BiyLHqrbPufV6dBj2|
-|宴                |2019/3/22      |懇親会紙ナプキン掲載用ロゴ    |  |
-|将軍・大老・大名    |2019/5/17      |広告用スライド素材           | https://goo.gl/forms/Om8G6JPWV4kqRwFS2|
-|将軍・大老・大名・侍 |2019/5/24      |貴社ノベルティリスト         | https://goo.gl/forms/lzkUNem56csFAs1Q2|
-|宴                |2019/6/20      |懇親会LTスライド            |  |
+|全スポンサー        |ご準備ができ次第  |Webサイト掲載用ロゴ         | https://goo.gl/forms/jDX7RRd58JtD895L2 |
+|将軍・大老・大名・侍 |ご準備ができ次第  |Webサイト掲載情報           | https://goo.gl/forms/Sqd5abCtY0EyN6W32 |
+|宴                |2019/1/31      |懇親会の冠名                | https://goo.gl/forms/aUqCTRCQC4QBJfC83 |
+|宴・将軍・大老・大名 |2019/3/22      |印刷物用ロゴ                | https://goo.gl/forms/BiyLHqrbPufV6dBj2 |
+|将軍・大老・大名    |2019/5/17      |広告用スライド素材           | https://goo.gl/forms/Om8G6JPWV4kqRwFS2 |
+|将軍・大老・大名・侍 |2019/5/24      |貴社ノベルティリスト         | https://goo.gl/forms/lzkUNem56csFAs1Q2 |
+|宴                |2019/6/20      |懇親会LTスライド            | https://goo.gl/forms/AOQxZhS9BYYBpC5t1 |
 
 ## 各特典について
 
