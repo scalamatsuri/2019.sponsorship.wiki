@@ -19,7 +19,7 @@
 ## 各特典について
 
 ### 開催期間中の各特典ご提供スケジュール
-[![schedule](https://gyazo.com/f01122bc396afbcf302a79e770dc1161/raw)](https://gyazo.com/f01122bc396afbcf302a79e770dc1161)
+[![schedule](blob/b244bb8cb691fb754027f6c689f77fb0a8d2c5dd/img/sponsorplan.png)](blob/b244bb8cb691fb754027f6c689f77fb0a8d2c5dd/img/sponsorplan.png)
 
 ### 通常プラン共通
 - [[招待枠|招待枠]]
