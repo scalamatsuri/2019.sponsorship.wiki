@@ -19,7 +19,7 @@
 ## 各特典について
 
 ### 開催期間中の各特典ご提供スケジュール
-[![schedule](blob/b244bb8cb691fb754027f6c689f77fb0a8d2c5dd/img/sponsorplan.png)](blob/b244bb8cb691fb754027f6c689f77fb0a8d2c5dd/img/sponsorplan.png)
+[![schedule](/scalamatsuri/2019.sponsorship/blob/b244bb8cb691fb754027f6c689f77fb0a8d2c5dd/img/sponsorplan.png)](/scalamatsuri/2019.sponsorship/blob/b244bb8cb691fb754027f6c689f77fb0a8d2c5dd/img/sponsorplan.png)
 
 ### 通常プラン共通
 - [[招待枠|招待枠]]
