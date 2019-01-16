@@ -9,7 +9,7 @@ ScalaMatsuriウェブサイトのトップページにロゴを掲載いたし�
 [![Screenshot from Gyazo](https://gyazo.com/ab929b04d0ed86dc0d8f7aaec25ab04d/raw)](https://gyazo.com/ab929b04d0ed86dc0d8f7aaec25ab04d)
 
 ## ご提出物
-以下の仕様を満たす、ScalaMatsuri Webサイトに掲載するロゴ画像をご送付ください。
+以下の仕様を満たす、ScalaMatsuri Webサイトに掲載するロゴ画像と、ロゴ画像から遷移するリンク先URLをご送付ください。
 
 - png / jpg / svg いずれかの形式のファイル
 - アスペクト比が20:7
